@@ -4,7 +4,7 @@
 //let paragrafo = document.querySelector('p');
 //paragrafo.innerHTML = 'Digite um número abaixo de 1 a 20.';
 let listaDeNumerosSorteados = [];
-let limiteDeNumerosSorteados = 20;
+let limiteDeNumerosSorteados = 30;
 let numeroSecreto = gerarNumeroAleatorio;
 let tentativas = 1;
 
@@ -18,7 +18,7 @@ function exibirTextoNaTela(Tag, texto) {
 
 function exibirMensagemInicial() {
     exibirTextoNaTela('h1', 'Qual o número secreto?');
-    exibirTextoNaTela('p', 'Digite um número abaixo de 1 a 20.');
+    exibirTextoNaTela('p', 'Digite um número abaixo de 1 a 30.');
 }
 
 exibirMensagemInicial();    
